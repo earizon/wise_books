@@ -1,0 +1,19 @@
+# REF: https://codeberg.org/git-pages/action 
+name: Publish
+on:
+  push:
+jobs:
+  publish:
+    runs-on: codeberg-tiny
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          # Use your favorite static site generator here!
+          mkdir _site && tar cf - --exclude "public" * | tar -C _site -xf -
+      - if: ${{ forgejo.event_name == 'push' && forgejo.event.ref == 'refs/heads/main' }}
+        uses: actions/git-pages@v2
+        with:
+          site: https://${{ forgejo.event.repository.owner.username }}.codeberg.page/${{ forgejo.event.repository.name }}/
+          token: ${{ forgejo.token }}
+          source: _site/
+          # pretty-urls: true
