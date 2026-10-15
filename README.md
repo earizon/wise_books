@@ -310,10 +310,10 @@ will feel at home with the Wise Books.
 
  Just a few examples on how this project is being used to document real
   world documentation:
-* [Java Documentation](https://earizon.github.io/txt_world_domination/viewer.html?payload=../JAVA/ALL.payload)
-* [Cryptography notes](https://earizon.github.io/txt_world_domination/viewer.html?payload=../cryptography/ALL.payload)
-* [Software Architecture](https://earizon.github.io/txt_world_domination/viewer.html?payload=../SoftwareArchitecture/ALL.payload)
-* [PostgreSQL Architecture](https://earizon.github.io/txt_world_domination/viewer.html?payload=../PostgreSQL/notes.txt)
+* [Java Documentation](https://earizon.github.io/wise_books/viewer.html?payload=../JAVA/ALL.payload)
+* [Cryptography notes](https://earizon.github.io/wise_books/viewer.html?payload=../cryptography/ALL.payload)
+* [Software Architecture](https://earizon.github.io/wise_books/viewer.html?payload=../SoftwareArchitecture/ALL.payload)
+* [PostgreSQL Architecture](https://earizon.github.io/wise_books/viewer.html?payload=../PostgreSQL/notes.txt)
 
 ## Why not using vector databases instead?
 
