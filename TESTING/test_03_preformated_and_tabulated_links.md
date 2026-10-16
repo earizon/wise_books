@@ -2,13 +2,13 @@
 
 ```
 ┌─ HEAD-Quarters ───────────────────────────────────┐
-│<https://github.com/earizon/txt_world_domination/> │
+│ <https://github.com/earizon/wise_books/>          │
 ├───────────────────────────────────────────────────┤
 │ Quick Links:                                      │
-│ (#uml) @[#bpmn]                                   │
-│ @[#TXTGeometricsymbols]  @[#TXTMathsymbols]       │
-│ @[#TXTWorldDominationAmmunition]  link ext        │
-│ @[#TXTWorldDominationCellebration] link ext       │
+│ <#uml> <#bpmn>                                    │
+│ <#TXTGeometricsymbols>  <#TXTMathsymbols>         │
+│ <#TXTWorldDominationAmmunition>  link ext         │
+│ <#TXTWorldDominationCellebration> link ext        │
 └───────────────────────────────────────────────────┘
 ```
 
@@ -34,25 +34,36 @@ vvvvvv
          | Yet another indented section.
         ```
 
-* Pre-formated code is a first class citizen. It allows to show txt diagrams,
-  asci-art and tabular data profiting for the 2 dimmensions in our monitor.
+## Pre-formated code in the Wise Books
+
+Compared to standard markdown, pre-formated code is a first class citizen in 
+the Wise Books. It allows to show txt diagrams, asci-art and tabular data
+profiting for the 2 dimmensions in our monitor.
+
   2D diagrams content allows to read/walk-over in arbitraty order,
-  while standard text is 1-dimensional with a well defined read/walk-over
-  order.<br/>
-  * Mathematically, they are completly different:
-    * Brain likes reading and learning in 1 dimension but ...
-      ```
-      | input ··> input ··> input ··> input ··> input ··> input ··> ...
-      ```
-    * Real world and real information is not unidimensional.
-      ```
-      |  ┌─·· input <······┐
-      |  v                 ·
-      |input ···> input ··─┤
-      |  ·                 ····> input 
-      |  ·
-      |  └─··> ...
-      ```
-  * **Dimensions are scarse in the Universe, don't waste them!** [[{doc_has.keypoint}]]
+while standard text is 1-dimensional with a well defined read/walk-over
+order.
+  
+
+  Mathematically, they are completly different:
+
+Brain likes reading and learning in 1 dimension
+
+  ```
+  | input ··> input ··> input ··> input ··> ...
+  ```
+
+but REAL WORLD and real information is not unidimensional.
+  ```
+  |
+  |    ┌─·· input <······┐
+  |    v                 ·
+  |  input ···> input ··─┤
+  |    ·                 ····> input 
+  |    ·
+  |    └─··> ...
+  |
+  | in fact, most of the times it is many-dimensional.
+  ```
 
 

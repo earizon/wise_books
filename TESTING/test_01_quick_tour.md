@@ -70,3 +70,29 @@ by making a copy of the following paragraph:
     <https://www.rfc-editor.org/rfc/rfc2616>
   3. Linux Kernel documentation:
     <https://github.com/torvalds/linux/tree/master/Documentation>
+
+
+## TEST 4: Make sure readers understand that REAL WORLD is complex and many-dimensions classification rocks!
+
+  The Wise Book project promotes tagging content according to "many-dimmensions", one
+dimension or topic for each orthogonal category and one subdimension or subtopic
+to better locate paragraphs inside each main dimension.
+
+Newcommers can be "scared" with this way of working. Just some references:
+
+- Moderm LLMs locate each token (each piece of a word) in up to 1024 dimenssions!!!
+
+- In Physic Science things are much worse:
+  - We need a minimum of 3 dimenssions to define magnitudes like force
+    in classical mechanics. 9 dimenssions are common when working with
+    gasses and liquids.
+  - A minimum of 4 dimenssions ared neede when moving to high-speed particles
+    because time is just another dimessions.
+  - Describing space-time curvature requires 20 dimensions.
+  - many more dimensions are needed when moving to quantum mechanics.
+  - Finally, infinite dimensions are needed when dealing with
+    quantum field theories, the only ones that really describe
+    reality the way it really is.
+
+By now the reader must suspect that placing files in folders and subfolders (unidimensional
+classification) will not work in the REAL (and complex) WORLD.

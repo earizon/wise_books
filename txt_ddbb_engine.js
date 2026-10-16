@@ -2,7 +2,7 @@
 import {parseMD2HTML} from "./lightmarkdown.js";
 
 const debug_topics_101=false
-const debug_fetch=false
+const debug_fetch=true
 const debug_topic_proximity=false
 
 class TopicCoordinate { //                                                      [{][[class.topicCoordinate]][[data_structure]]
@@ -386,6 +386,8 @@ console.dir([ url_txt_source ]);
 
     async init() {
       const url_tree = await Promise.all( await this.url2PayloadPromiseList(this.URL_SOURCE))
+      if (debug_fetch) { setTimeout(()=> { console.log("url_tree:"+url_tree) }, 1000) }
+
       const url_list_with_dups = url_tree.filter(it => { return it.length>0 }).flat(Infinity)
       /*
        * url_list_with_dups can contain (maybe) duplicates, if different "payloads"

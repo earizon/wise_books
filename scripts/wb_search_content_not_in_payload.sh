@@ -1,5 +1,9 @@
 #!/bin/bash
 
+# Apropos
+# 
+# Report *txt/*md files not "indexed" in the payload.
+
 readonly DEBUG=${DEBUG:-0}
 readonly WD=$(pwd)
 find ${WD} -maxdepth 3 -type d | grep -v \.git |  sed "s/^\.\///" | while read D ; do

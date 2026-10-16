@@ -7,6 +7,11 @@ with best pattern classification practices.
 
 ## Daily use
 
+
+<https://github.com/earizon/StaticFilesystemWebServer/releases/>
+
+0. PRE-SETUP:  You need a wise book viewer to take profit of the markdown extension.
+   One is provided in this same project. See later on for details.
 1. Using your favorite text editor, you write arbitrary content in markdown.
   A single markdown can represent a quick note, a new idea, a draft,
   some TO-DO task, ... "anything".
@@ -61,9 +66,43 @@ with best pattern classification practices.
     ├─ ...
   ```
 
-4. Use the free and open source viewer provided in this project to profit from
+5. Use the free and open source viewer provided in this project to profit from
    the tag and payload extensions to standard markdown (hopefully a new version
    of markdown will standardize it and make them available to any other viewer).
+
+## Wise Book Viewer
+
+  A Wise Book viewer is needed to understand the markdown extensions and the payload
+files. No worries, one is provided here. The viewer works like follows:
+
+  ```
+  |viewer.html|    ···> local web server ···> Web Browser 
+  on our local
+  file system 
+  (our laptop disk)
+  ```
+
+- The viewer.html provides the wise book application supporting payloads and
+  markdown extensions.
+- Most moderm browsers will not trust loading html pages from disks since they
+  can not verify the origin.
+- To solve this we run a local web server "between" the viewer and the real
+  web browser. 
+  - For Linux and MacOSX and script is provided in `scripts/launch_web_server.sh`
+    that will download a web server, execute it and open a web browser pointing
+    to index.html. index.html itself contains different arbitrary links that opens 
+    the viewer.html pointing to different arbitrary projects. 
+    Modify it at will or just open the browser pointing direcly to viewer.html
+    indicating some content 
+    ```
+    http://localhost:7777/viewer.html?payload=my_wise_book/my_chapter.md      <·· Alt 1:
+    http://localhost:7777/viewer.html?payload=my_wise_book/my_book.payload    <·· Alt 2:
+    └─────────────┬─────────────────┘         └───────────┬──────────────┘
+       The viewer provided in this                The content you
+           project                                  are writing
+    ```
+
+
 
  This projects aims to provide an easy-to-use tool for "long life" (years or tens of years)
 documentation management:

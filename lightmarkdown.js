@@ -1,5 +1,5 @@
-const debug_latex=true
-const debug_pre=true
+const debug_latex=false
+const debug_pre=false
 const QUOT/*ationMark*/='ºq '
 
 class P /*(Paragraph with metadata) */ { 
