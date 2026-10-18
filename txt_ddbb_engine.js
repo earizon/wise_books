@@ -298,6 +298,8 @@ class TXTDBEngine {
         const ctrlToken_l = parseCtrlTokens(paragraph).split(/([{}])/);
         ctrlToken_l.forEach( segment => {
           if ( segment == '') { return; }
+          // TODO:(0) Allow for '{?' blocks. Create new block only if no block exists in the stack.
+          // allows for duplicated [[{?mainTopic]] -> [[{?mainTopic]] when concatenating payloads
           if ( segment == '{') {
               blockStack.push( new Block ( [idx], {}, blockStack.at(-1) ) )
               if (maxStackLength<blockStack.length){
