@@ -249,8 +249,8 @@ def norm_taxonomy_file(text):
   return sorted(set(normalized))
 
 def require_taxonomy():
-  if not Path(WB__TAXONOMY).exists() or Path(taxfile).stat().st_size == 0:
-    die(f"taxonomy file '{taxfile}' is missing or empty. Run: build-taxonomy")
+  if not Path(WB__TAXONOMY).exists() or Path(WB__TAXONOMY).stat().st_size == 0:
+    die(f"taxonomy file '{WB__TAXONOMY}' is missing or empty. Run: build-taxonomy")
   return Path(WB__TAXONOMY).read_text()
 
 
@@ -493,13 +493,9 @@ VOCABULARY (the ONLY valid tags):
   plen = 0
   
   SYS_PROMPT= f"""{PROMPT_TAGGER} {tag_list}"""
-  INSTRUCTIONS=f"""\
-- Assign tags to the numbered paragraphs that follow.
-- Use at most {WB__MAX_TAGS} tags per paragraph.
-- Respond with ONLY the JSON object, with every paragraph ID present."""
+  INSTRUCTIONS=f"""Assign tags to the numbered paragraphs that follow:  Use at most {WB__MAX_TAGS} tags per paragraph. Respond with ONLY the JSON object, with every paragraph ID present."""
   for num in candidates_IDs:
     block = block_text[num]
-    # TODO:(0) TODO:(fix) payload is always empty.
     if PAYLOAD and (plen + len(block)) > WB__BATCH_CHARS:
       llm_resp = run_llm_call( sys_prompt = SYS_PROMPT, instructions=INSTRUCTIONS, payload=PAYLOAD, verbose=verbose)
       parsed_tagmap, invalid = parse_tag_response(llm_resp, TAXONOMY_NORMALIZED)
