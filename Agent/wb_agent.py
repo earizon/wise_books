@@ -536,7 +536,7 @@ def funTagFile(filepath: Union[str, Path], verbose: bool = False) -> int:
   PAYLOAD: str = ""
   plen: int = 0
   global PROMPT_TAGGER 
-  SYS_PROMPT: str = f"""{PROMPT_TAGGER} {tag_list}"""
+  SYS_PROMPT: str = f"""{PROMPT_TAGGER}\n{tag_list}\n"""
   INSTRUCTIONS: str = f"""Assign tags to the numbered paragraphs that follow:  Use at most {WB__MAX_TAGS} tags per paragraph. Respond with ONLY the JSON object, with every paragraph ID present."""
   for num in candidates_IDs:
     block: str = block_text[num]
